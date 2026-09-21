@@ -13,7 +13,7 @@ title: Quinte Mesh
 
 ### The Network is Live
 
-We've got **7 MeshCore nodes** up and running across the Quinte region. The network is growing with the support of a wonderful community.
+We have **over 40 MeshCore repeater nodes** up and running across the Quinte region. The network is growing with the support of a wonderful community.
 
 Mesh networks don't depend on cell towers or internet infrastructure. When the power goes out or the towers get overloaded, the mesh still works. It's a "Plan B" for the Quinte region, and it's free to use.
 
